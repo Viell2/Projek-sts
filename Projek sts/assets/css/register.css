@@ -1,0 +1,168 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY STYLES (Background & Centering) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Tema background: Ungu/Biru */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* REGISTER CONTAINER */
+.register-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    transition: transform 0.3s ease;
+}
+
+.register-container:hover {
+    transform: translateY(-5px);
+}
+
+/* HEADING */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 700;
+    /* Gradien warna pada teks */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* FORM GROUP FOR SPACING */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* INPUT & SELECT STYLES */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 15px;
+    /* Padding disesuaikan di bagian .input-icon input */
+    border: 2px solid #e1e1e1;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+    -webkit-appearance: none; /* Hilangkan default style untuk select pada beberapa browser */
+    -moz-appearance: none;
+    appearance: none;
+}
+
+/* FOCUS EFFECT */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus {
+    outline: none;
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+select {
+    cursor: pointer;
+}
+
+/* REGISTER BUTTON STYLES */
+.register-btn {
+    width: 100%;
+    padding: 15px;
+    /* Tema warna tombol: Hijau */
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.register-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* LOGIN LINK STYLES */
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+}
+
+.login-link a {
+    color: #667eea; /* Warna link: Biru */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.login-link a:hover {
+    color: #764ba2; /* Warna hover: Ungu */
+    text-decoration: underline;
+}
+
+/* INPUT WITH ICON STYLES */
+.input-icon {
+    position: relative;
+}
+
+.input-icon i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    pointer-events: none; /* Pastikan ikon tidak mengganggu klik input */
+}
+
+.input-icon input,
+.input-icon select {
+    /* Tambahkan padding kiri untuk memberi ruang pada ikon */
+    padding-left: 45px; 
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+    .register-container {
+        padding: 30px 20px;
+        margin: 10px;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+        padding: 12px;
+    }
+    
+    .input-icon input,
+    .input-icon select {
+        padding-left: 40px; /* Sedikit kurangi padding kiri pada layar kecil */
+    }
+}

@@ -1,0 +1,144 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY STYLES (Background & Centering) - TEMA UNGU/BIRU */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* TEMA UTAMA: Gradien Ungu/Biru */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 30px;
+    color: #333;
+    text-align: center;
+}
+
+/* JUDUL DASHBOARD */
+h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: white;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* LOGOUT BUTTON */
+.logout {
+    float: right;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+}
+
+.logout:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 107, 107, 0.5);
+}
+
+/* STATS CONTAINER (FLEXBOX) */
+.stats {
+    clear: both; /* Penting untuk membersihkan float logout */
+    max-width: 1000px;
+    margin: 60px auto 0 auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* STATISTICAL BOX */
+.stat-box {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    flex: 1; /* Agar setiap box memiliki lebar yang sama */
+    min-width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    border-top: 6px solid #667eea; /* Garis tema di atas */
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);
+}
+
+.stat-box h3 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    /* Gradien pada Angka */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-box p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* LINK KELOLA (Tombol Aksi) */
+.stat-box a {
+    display: inline-block;
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.stat-box a:hover {
+    background: linear-gradient(135deg, #45a049 0%, #3e8e41 100%);
+    transform: translateY(-1px);
+}
+
+/* MEDIA QUERIES (Responsif) */
+@media (max-width: 900px) {
+    .stats {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+    
+    .logout {
+        position: absolute;
+        top: 25px;
+        right: 20px;
+        padding: 8px 15px;
+    }
+    
+    .stats {
+        margin-top: 40px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .stat-box {
+        min-width: 100%;
+    }
+}

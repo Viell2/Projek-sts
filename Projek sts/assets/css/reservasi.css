@@ -1,0 +1,166 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY STYLES (Background & Centering) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* TEMA UTAMA: Gradien Ungu/Biru */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+
+/* FORM CONTAINER */
+.form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* JUDUL FORM */
+.form-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* DETAIL KAMAR */
+.room-details {
+    background: #f7f9fc;
+    border: 1px solid #e1e1e1;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.room-details h3 {
+    color: #444;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.room-details p {
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.room-details .price-info {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #764ba2;
+}
+
+/* IKON dalam detail kamar */
+.room-details i {
+    margin-right: 8px;
+    color: #667eea;
+}
+
+/* PESAN ERROR */
+.error-message {
+    background-color: #ffeaea;
+    color: #dc3545;
+    padding: 10px 15px;
+    border: 1px solid #dc3545;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* FORM GROUP & INPUTS */
+.form-group {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.reservation-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.reservation-form label i {
+    margin-right: 8px;
+    color: #667eea;
+}
+
+.reservation-form input[type="date"],
+.reservation-form input[type="number"],
+.reservation-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e1e1;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background: #f8f9fa;
+}
+
+.reservation-form input:focus,
+.reservation-form textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.reservation-form textarea {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    /* Warna: Hijau (Tombol Aksi) */
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 8px 15px rgba(76, 175, 80, 0.3);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(76, 175, 80, 0.4);
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 600px) {
+    .form-container {
+        padding: 25px 20px;
+        margin: 10px;
+    }
+    
+    .form-title {
+        font-size: 1.8rem;
+    }
+
+    .submit-btn {
+        padding: 12px;
+    }
+}
